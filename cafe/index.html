@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>John's Coffee - Specialty Coffee in Stockholm</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#F9F7F4',
+            'cream-dark': '#EDEAE3',
+            charcoal: '#1A1A1A',
+            'charcoal-light': '#5C5450',
+            terracotta: '#B83920',
+            'terracotta-dark': '#A04A32',
+            gold: '#D4A853',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    .nav-link { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: #5C5450; transition: color 0.3s ease; text-decoration: none; }
+    .nav-link:hover { color: #B83920; }
+    .section-label { font-size: 0.65rem; letter-spacing: 0.3em; text-transform: uppercase; color: #5C5450; }
+    .divider { width: 60px; height: 1px; background-color: #B83920; margin: 0 auto; }
+    .menu-card img { transition: transform 0.3s ease; }
+    .menu-card:hover img { transform: scale(1.02); }
+  </style>
+</head>
+<body class="bg-cream text-charcoal antialiased leading-relaxed font-sans">
+
+  <!-- Header / Navigation -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-cream/90 backdrop-blur-sm border-b border-cream-dark/50">
+    <div class="max-w-6xl mx-auto flex items-center justify-between px-4 md:px-8 py-3">
+      <nav class="hidden md:flex gap-6">
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#about" class="nav-link">About</a>
+      </nav>
+      <img src="logo.png" alt="John's Coffee" class="h-14 md:h-20 w-auto object-contain">
+      <nav class="flex gap-4 md:gap-6">
+        <a href="#about" class="nav-link text-xs md:text-sm">About</a>
+        <a href="#contact" class="nav-link text-xs md:text-sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative min-h-screen flex items-center justify-center bg-cover bg-center pt-16" style='background-image: url("hero-bg.jpg");'>
+    <div class="absolute inset-0 bg-charcoal/25"></div>
+    <div class="relative z-10 text-center px-4 md:px-8 py-32 md:py-0">
+      <h1 class="font-sans text-3xl md:text-7xl font-bold text-white mb-3 md:mb-4 tracking-tight leading-tight">John's Coffee</h1>
+      <div class="divider mb-4 md:mb-6" style="background-color: #D4A853;"></div>
+      <p class="font-sans italic text-base md:text-lg text-white/90">Specialty coffee, roasted with care in Stockholm</p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="max-w-6xl mx-auto px-4 md:px-8 py-16 md:py-20">
+    <p class="section-label text-center block mb-4 md:mb-6">Our Story</p>
+    <div class="divider mb-6 md:mb-8"></div>
+    <p class="font-sans text-base md:text-lg text-charcoal-light max-w-xl mx-auto leading-relaxed px-2 text-center mb-8 md:mb-10">
+      John's Coffee started as a simple idea: great coffee shouldn't be complicated. Nestled in the heart of Stockholm, we roast small batches daily and serve them in a space that feels like home. Whether you're grabbing a quick espresso or settling in with a pour-over, we want every visit to feel like a moment of calm in your day.
+    </p>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 max-w-3xl mx-auto">
+      <img src="about-interior-wide.jpg" alt="Café interior" class="w-full aspect-square object-cover">
+      <img src="about-barista.jpg" alt="Barista at work" class="w-full aspect-square object-cover">
+      <img src="about-roasting-detail.jpg" alt="Roasting process" class="w-full aspect-square object-cover">
+      <img src="about-cafe-corner.jpg" alt="Cozy corner" class="w-full aspect-square object-cover">
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="bg-cream-dark py-16 md:py-20 px-4 md:px-8">
+    <div class="max-w-6xl mx-auto text-center mb-8 md:mb-10">
+      <p class="section-label block mb-4 md:mb-6">Our Menu</p>
+      <div class="divider mb-6 md:mb-8"></div>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4 max-w-4xl mx-auto">
+      <div class="menu-card bg-white overflow-hidden">
+        <img src="menu-espresso.jpg" alt="Espresso" class="w-full aspect-square object-cover">
+        <p class="font-sans font-semibold text-xs md:text-sm mt-2 text-center">Espresso</p>
+        <p class="text-[10px] md:text-xs text-charcoal-light text-center mt-1">kr 38</p>
+      </div>
+      <div class="menu-card bg-white overflow-hidden">
+        <img src="menu-pourover.jpg" alt="Pour-over" class="w-full aspect-square object-cover">
+        <p class="font-sans font-semibold text-xs md:text-sm mt-2 text-center">Pour-over</p>
+        <p class="text-[10px] md:text-xs text-charcoal-light text-center mt-1">kr 48</p>
+      </div>
+      <div class="menu-card bg-white overflow-hidden">
+        <img src="menu-latte.jpg" alt="Latte" class="w-full aspect-square object-cover">
+        <p class="font-sans font-semibold text-xs md:text-sm mt-2 text-center">Cappuccino</p>
+        <p class="text-[10px] md:text-xs text-charcoal-light text-center mt-1">kr 45</p>
+      </div>
+      <div class="menu-card bg-white overflow-hidden">
+        <img src="menu-coldbrew.jpg" alt="Cold brew" class="w-full aspect-square object-cover">
+        <p class="font-sans font-semibold text-xs md:text-sm mt-2 text-center">Cold Brew</p>
+        <p class="text-[10px] md:text-xs text-charcoal-light text-center mt-1">kr 48</p>
+      </div>
+      <div class="menu-card bg-white overflow-hidden">
+        <img src="menu-pastry.jpg" alt="Pastries" class="w-full aspect-square object-cover">
+        <p class="font-sans font-semibold text-xs md:text-sm mt-2 text-center">Fresh Pastries</p>
+        <p class="text-[10px] md:text-xs text-charcoal-light text-center mt-1">from kr 35</p>
+      </div>
+      <div class="menu-card bg-white overflow-hidden">
+        <img src="menu-beans-macro.jpg" alt="Coffee beans" class="w-full aspect-square object-cover">
+        <p class="font-sans font-semibold text-xs md:text-sm mt-2 text-center">Bag Your Beans</p>
+        <p class="text-[10px] md:text-xs text-charcoal-light text-center mt-1">from kr 89</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="max-w-6xl mx-auto px-4 md:px-8 py-16 md:py-20">
+    <p class="section-label text-center block mb-4 md:mb-6">Our Space</p>
+    <div class="divider mb-6 md:mb-8"></div>
+    <div class="grid grid-cols-2 md:grid-cols-6 gap-3 md:gap-4 max-w-5xl mx-auto">
+      <img src="gallery-counter.jpg" alt="Café counter" class="w-full aspect-square object-cover md:col-span-2">
+      <img src="gallery-shelf.jpg" alt="Coffee shelf" class="w-full aspect-square object-cover md:col-span-2">
+      <img src="gallery-latte-art.jpg" alt="Latte art" class="w-full aspect-square object-cover md:col-span-2">
+      <img src="gallery-beans-pile.jpg" alt="Coffee beans" class="w-full aspect-square object-cover md:col-span-3">
+      <img src="gallery-cafe-exterior.jpg" alt="Café exterior" class="w-full aspect-square object-cover md:col-span-3">
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="bg-white py-16 md:py-20 px-4 md:px-8">
+    <div class="max-w-4xl mx-auto text-center">
+      <p class="section-label block mb-4 md:mb-6">Visit Us</p>
+      <div class="divider mb-6 md:mb-8"></div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mb-6 md:mb-8 text-left max-w-2xl mx-auto">
+        <div>
+          <h3 class="font-sans font-semibold text-base md:text-lg mb-2">Address</h3>
+          <p class="text-charcoal-light text-xs md:text-sm leading-relaxed">Sveavägen 42<br>111 34 Stockholm, Sweden</p>
+        </div>
+        <div>
+          <h3 class="font-sans font-semibold text-base md:text-lg mb-2">Hours</h3>
+          <p class="text-charcoal-light text-xs md:text-sm leading-relaxed">Mon - Fri: 7:00 - 19:00<br>Sat - Sun: 9:00 - 17:00</p>
+        </div>
+      </div>
+      <a href="tel:+46701234567" class="inline-block text-terracotta font-medium text-sm md:text-base tracking-wide hover:text-terracotta-dark transition-colors">+46 70 123 45 67</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-charcoal text-white/70 py-6 md:py-8 px-4 md:px-8">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-3 md:gap-4">
+      <p class="text-[10px] md:text-xs">&copy; 2026 John's Coffee. All rights reserved.</p>
+      <div class="flex gap-4 md:gap-6">
+        <a href="#" class="text-[10px] md:text-xs hover:text-white transition-colors">Instagram</a>
+        <a href="#" class="text-[10px] md:text-xs hover:text-white transition-colors">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

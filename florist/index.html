@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olivia's Flowers — Fresh Local Floral Design</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#F9F7F4',
+            'cream-dark': '#EDE8E0',
+            charcoal: '#1C1C1C',
+            'charcoal-light': '#2D2D2D',
+            sage: '#4A7C59',
+            'sage-dark': '#3A6248',
+            terracotta: '#C4846C',
+            'terracotta-dark': '#A86D56',
+            'warm-gray': '#D4CFC8',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .gallery-img { opacity: 0.75; transition: opacity 0.4s ease; }
+    .gallery-img:hover { opacity: 1; }
+    .service-card img { transition: transform 0.4s ease; }
+    .service-card:hover img { transform: scale(1.02); }
+    .nav-link { letter-spacing: 0.15em; text-transform: uppercase; font-size: 0.65rem; font-weight: 400; transition: color 0.3s ease; }
+    .nav-link:hover { color: #4A7C59; }
+    .section-label { letter-spacing: 0.2em; text-transform: uppercase; font-size: 0.6rem; font-weight: 500; color: #4A7C59; margin-bottom: 0.75rem; }
+    .divider { width: 60px; height: 1px; background-color: #D4CFC8; margin: 1.5rem 0; }
+    .hero-overlay { background: linear-gradient(to bottom, rgba(249,247,244,0.3) 0%, rgba(249,247,244,0.6) 100%); }
+  </style>
+</head>
+<body class="bg-cream text-charcoal antialiased leading-relaxed">
+
+  <!-- Header / Navigation -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-cream/95 backdrop-blur-sm border-b border-warm-gray/30">
+    <div class="max-w-6xl mx-auto px-4 md:px-8 flex items-center justify-between h-14 md:h-20">
+      <a href="#" class="flex-shrink-0">
+        <img src="logo-florist.jpg" alt="Olivia's Flowers" class="h-10 md:h-14 w-auto">
+      </a>
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="#about" class="nav-link text-charcoal/70 hover:text-sage">About</a>
+        <a href="#products" class="nav-link text-charcoal/70 hover:text-sage">Shop</a>
+        <a href="#portfolio" class="nav-link text-charcoal/70 hover:text-sage">Portfolio</a>
+        <a href="#services" class="nav-link text-charcoal/70 hover:text-sage">Services</a>
+        <a href="#contact" class="nav-link text-charcoal/70 hover:text-sage">Contact</a>
+      </nav>
+      <!-- Mobile hamburger placeholder -->
+      <div class="md:hidden">
+        <a href="#contact" class="text-xs uppercase tracking-widest text-sage font-medium">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="relative min-h-screen pt-16 md:pt-0 flex items-end justify-center overflow-hidden">
+    <img src="hero-main.jpg" alt="Fresh seasonal flower arrangement" class="absolute inset-0 w-full h-full object-cover">
+    <div class="hero-overlay absolute inset-0"></div>
+    <div class="relative z-10 text-center pb-16 md:pb-32 px-4">
+      <p class="section-label mb-3">Fresh Local Floral Design</p>
+      <h1 class="font-serif text-3xl md:text-5xl lg:text-7xl font-300 text-charcoal leading-tight tracking-wide">
+        Olivia's Flowers
+      </h1>
+      <div class="divider mx-auto mt-6 mb-6"></div>
+      <p class="font-sans text-sm md:text-base text-charcoal/80 max-w-md mx-auto font-light leading-relaxed">
+        Hand-tied arrangements crafted with love from the freshest seasonal blooms. Local flower shop delivering beauty to your door.
+      </p>
+      <a href="#products" class="inline-block mt-8 px-8 py-3 bg-sage text-white text-xs uppercase tracking-widest hover:bg-sage-dark transition-colors duration-300">
+        Shop Arrangements
+      </a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 md:py-24 px-4 md:px-8 max-w-6xl mx-auto">
+    <div class="text-center mb-12 md:mb-16">
+      <p class="section-label">Our Story</p>
+      <h2 class="font-serif text-3xl md:text-5xl font-300 text-charcoal leading-tight tracking-wide">A Local Shop with Heart</h2>
+      <div class="divider mx-auto mt-6"></div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 items-start">
+      <div>
+        <img src="about-shop-interior.jpg" alt="Olivia's Flowers shop interior" class="w-full h-auto gallery-img object-cover">
+      </div>
+      <div class="md:pt-8">
+        <p class="text-sm md:text-base text-charcoal/80 leading-relaxed mb-6 font-light">
+          Olivia's Flowers is a local independent flower shop dedicated to creating beautiful, fresh arrangements for every occasion. We source our blooms from nearby farms whenever possible, ensuring the freshest flowers reach your home or event.
+        </p>
+        <p class="text-sm md:text-base text-charcoal/80 leading-relaxed mb-6 font-light">
+          Every arrangement is hand-tied with care and intention. We believe that flowers have the power to transform spaces, lift spirits, and create lasting memories. From everyday bouquets to stunning wedding florals, we bring the same level of artistry and love to every stem.
+        </p>
+        <div class="grid grid-cols-2 gap-4 md:gap-6 mt-8">
+          <div>
+            <img src="about-flower-detail.jpg" alt="Close-up of garden rose petals" class="w-full h-auto gallery-img object-cover rounded-sm">
+          </div>
+          <div class="flex flex-col justify-center space-y-3">
+            <div class="flex items-start gap-3">
+              <span class="text-sage text-lg mt-0.5">&#10003;</span>
+              <p class="text-xs md:text-sm text-charcoal/70 font-light">Fresh seasonal blooms</p>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-sage text-lg mt-0.5">&#10003;</span>
+              <p class="text-xs md:text-sm text-charcoal/70 font-light">Locally sourced when possible</p>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-sage text-lg mt-0.5">&#10003;</span>
+              <p class="text-xs md:text-sm text-charcoal/70 font-light">Hand-tied with care</p>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-sage text-lg mt-0.5">&#10003;</span>
+              <p class="text-xs md:text-sm text-charcoal/70 font-light">Same-day delivery available</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Showcase -->
+  <section id="products" class="py-16 md:py-24 px-4 md:px-8 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12 md:mb-16">
+        <p class="section-label">Shop</p>
+        <h2 class="font-serif text-3xl md:text-5xl font-300 text-charcoal leading-tight tracking-wide">Our Arrangements</h2>
+        <div class="divider mx-auto mt-6"></div>
+        <p class="text-sm md:text-base text-charcoal/60 max-w-lg mx-auto font-light mt-4">
+          Each arrangement is freshly hand-tied to order. Browse our most popular selections or contact us for a custom creation.
+        </p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-6">
+        <!-- Product 1 -->
+        <div class="group cursor-pointer">
+          <div class="overflow-hidden mb-3 md:mb-4">
+            <img src="product-bouquet-garden.jpg" alt="Garden-style bouquet" class="w-full h-auto gallery-img object-cover aspect-square group-hover:scale-[1.02] transition-transform duration-500">
+          </div>
+          <h3 class="font-serif text-sm md:text-base text-charcoal tracking-wide">Garden Bouquet</h3>
+          <p class="text-xs md:text-sm text-sage mt-1 font-medium">$65</p>
+        </div>
+        <!-- Product 2 -->
+        <div class="group cursor-pointer">
+          <div class="overflow-hidden mb-3 md:mb-4">
+            <img src="product-box-luxury.jpg" alt="Luxury floral gift box" class="w-full h-auto gallery-img object-cover aspect-square group-hover:scale-[1.02] transition-transform duration-500">
+          </div>
+          <h3 class="font-serif text-sm md:text-base text-charcoal tracking-wide">Floral Gift Box</h3>
+          <p class="text-xs md:text-sm text-sage mt-1 font-medium">$80</p>
+        </div>
+        <!-- Product 3 -->
+        <div class="group cursor-pointer">
+          <div class="overflow-hidden mb-3 md:mb-4">
+            <img src="product-roses-red.jpg" alt="Classic red rose bouquet" class="w-full h-auto gallery-img object-cover aspect-square group-hover:scale-[1.02] transition-transform duration-500">
+          </div>
+          <h3 class="font-serif text-sm md:text-base text-charcoal tracking-wide">Classic Roses</h3>
+          <p class="text-xs md:text-sm text-sage mt-1 font-medium">$55</p>
+        </div>
+        <!-- Product 4 -->
+        <div class="group cursor-pointer">
+          <div class="overflow-hidden mb-3 md:mb-4">
+            <img src="product-mixed-bright.jpg" alt="Vibrant mixed flower arrangement" class="w-full h-auto gallery-img object-cover aspect-square group-hover:scale-[1.02] transition-transform duration-500">
+          </div>
+          <h3 class="font-serif text-sm md:text-base text-charcoal tracking-wide">Summer Burst</h3>
+          <p class="text-xs md:text-sm text-sage mt-1 font-medium">$70</p>
+        </div>
+        <!-- Product 5 -->
+        <div class="group cursor-pointer">
+          <div class="overflow-hidden mb-3 md:mb-4">
+            <img src="product-wedding-bouquet.jpg" alt="Elegant bridal wedding bouquet" class="w-full h-auto gallery-img object-cover aspect-square group-hover:scale-[1.02] transition-transform duration-500">
+          </div>
+          <h3 class="font-serif text-sm md:text-base text-charcoal tracking-wide">Bridal Bouquet</h3>
+          <p class="text-xs md:text-sm text-charcoal/50 mt-1 font-light italic">Custom pricing</p>
+        </div>
+        <!-- Product 6 -->
+        <div class="group cursor-pointer">
+          <div class="overflow-hidden mb-3 md:mb-4">
+            <img src="product-centerpiece.jpg" alt="Elegant table centerpiece" class="w-full h-auto gallery-img object-cover aspect-square group-hover:scale-[1.02] transition-transform duration-500">
+          </div>
+          <h3 class="font-serif text-sm md:text-base text-charcoal tracking-wide">Table Centerpiece</h3>
+          <p class="text-xs md:text-sm text-sage mt-1 font-medium">$90</p>
+        </div>
+      </div>
+      <div class="text-center mt-10 md:mt-14">
+        <a href="#contact" class="inline-block px-8 py-3 bg-sage text-white text-xs uppercase tracking-widest hover:bg-sage-dark transition-colors duration-300">
+          Order a Custom Arrangement
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio / Gallery -->
+  <section id="portfolio" class="py-16 md:py-24 px-4 md:px-8 max-w-6xl mx-auto">
+    <div class="text-center mb-12 md:mb-16">
+      <p class="section-label">Portfolio</p>
+      <h2 class="font-serif text-3xl md:text-5xl font-300 text-charcoal leading-tight tracking-wide">Our Work</h2>
+      <div class="divider mx-auto mt-6"></div>
+      <p class="text-sm md:text-base text-charcoal/60 max-w-lg mx-auto font-light mt-4">
+        From intimate bouquets to grand event installations, see how our flowers bring spaces to life.
+      </p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-6 mb-6 md:mb-8">
+      <div class="md:col-span-2 overflow-hidden">
+        <img src="product-flower-wall.jpg" alt="Flower wall installation for event" class="w-full h-auto gallery-img object-cover hover:scale-[1.01] transition-transform duration-700">
+      </div>
+      <div>
+        <img src="service-wedding-arch.jpg" alt="Round floral wedding arch" class="w-full h-auto gallery-img object-cover hover:scale-[1.02] transition-transform duration-500">
+      </div>
+      <div>
+        <img src="service-event-setup.jpg" alt="Event reception table with floral centerpieces" class="w-full h-auto gallery-img object-cover hover:scale-[1.02] transition-transform duration-500">
+      </div>
+    </div>
+    <div class="text-center">
+      <p class="text-xs md:text-sm text-charcoal/50 italic font-light">Wedding arch, event centerpieces, and flower wall installations available for all occasions.</p>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-16 md:py-24 px-4 md:px-8 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12 md:mb-16">
+        <p class="section-label">Services</p>
+        <h2 class="font-serif text-3xl md:text-5xl font-300 text-charcoal leading-tight tracking-wide">What We Offer</h2>
+        <div class="divider mx-auto mt-6"></div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+        <!-- Service 1 -->
+        <div class="service-card text-center group cursor-pointer">
+          <div class="overflow-hidden mb-4 md:mb-6">
+            <img src="service-wedding-arch.jpg" alt="Wedding floral design" class="w-full h-auto gallery-img object-cover aspect-[4/3] group-hover:scale-[1.02] transition-transform duration-500">
+          </div>
+          <h3 class="font-serif text-lg md:text-xl text-charcoal tracking-wide mb-2">Wedding Florals</h3>
+          <p class="text-xs md:text-sm text-charcoal/60 font-light leading-relaxed px-2">
+            Full-service wedding floral design from bridal bouquets to ceremony arches and reception centerpieces. Let us bring your vision to life.
+          </p>
+        </div>
+        <!-- Service 2 -->
+        <div class="service-card text-center group cursor-pointer">
+          <div class="overflow-hidden mb-4 md:mb-6">
+            <img src="service-event-setup.jpg" alt="Event floral design" class="w-full h-auto gallery-img object-cover aspect-[4/3] group-hover:scale-[1.02] transition-transform duration-500">
+          </div>
+          <h3 class="font-serif text-lg md:text-xl text-charcoal tracking-wide mb-2">Event Design</h3>
+          <p class="text-xs md:text-sm text-charcoal/60 font-light leading-relaxed px-2">
+            Corporate events, private parties, galas, and celebrations. We create stunning floral installations that set the perfect mood.
+          </p>
+        </div>
+        <!-- Service 3 -->
+        <div class="service-card text-center group cursor-pointer">
+          <div class="overflow-hidden mb-4 md:mb-6">
+            <img src="service-daily-flower.jpg" alt="Everyday flower delivery" class="w-full h-auto gallery-img object-cover aspect-square group-hover:scale-[1.02] transition-transform duration-500">
+          </div>
+          <h3 class="font-serif text-lg md:text-xl text-charcoal tracking-wide mb-2">Daily Delivery</h3>
+          <p class="text-xs md:text-sm text-charcoal/60 font-light leading-relaxed px-2">
+            Fresh hand-tied arrangements delivered to your door. Same-day delivery available for local orders placed before 1pm.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detail Accent Strip -->
+  <section class="py-8 md:py-12 px-4 md:px-8">
+    <div class="max-w-6xl mx-auto flex items-center justify-center gap-3 md:gap-6 overflow-hidden">
+      <img src="detail-petals-macro.jpg" alt="Close-up of flower petals" class="w-20 md:w-28 h-20 md:h-28 object-cover gallery-img rounded-sm flex-shrink-0">
+      <img src="detail-eucalyptus.jpg" alt="Fresh eucalyptus leaves" class="w-20 md:w-28 h-20 md:h-28 object-cover gallery-img rounded-sm flex-shrink-0">
+    </div>
+  </section>
+
+  <!-- Contact / Footer -->
+  <footer id="contact" class="bg-charcoal text-white py-16 md:py-24 px-4 md:px-8">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-16">
+      <!-- Brand -->
+      <div>
+        <img src="logo-florist.jpg" alt="Olivia's Flowers" class="h-12 md:h-16 w-auto mb-6 brightness-0 invert">
+        <p class="text-xs md:text-sm text-white/60 font-light leading-relaxed max-w-xs">
+          Fresh local floral design for every occasion. Hand-tied with love from the finest seasonal blooms.
+        </p>
+      </div>
+      <!-- Contact Info -->
+      <div>
+        <h4 class="text-xs uppercase tracking-widest text-sage mb-4 font-medium">Get in Touch</h4>
+        <div class="space-y-3 text-xs md:text-sm text-white/70 font-light">
+          <p>123 Bloom Street<br>Your City, State 12345</p>
+          <p><a href="tel:+15551234567" class="hover:text-sage transition-colors duration-300">(555) 123-4567</a></p>
+          <p><a href="mailto:hello@oliviasflowers.com" class="hover:text-sage transition-colors duration-300">hello@oliviasflowers.com</a></p>
+        </div>
+      </div>
+      <!-- Hours -->
+      <div>
+        <h4 class="text-xs uppercase tracking-widest text-sage mb-4 font-medium">Shop Hours</h4>
+        <div class="space-y-2 text-xs md:text-sm text-white/70 font-light">
+          <p>Tuesday - Friday: 10am - 6pm</p>
+          <p>Saturday: 10am - 6pm</p>
+          <p>Sunday: 12pm - 5pm</p>
+          <p class="text-white/40">Monday: Closed</p>
+        </div>
+      </div>
+    </div>
+    <!-- Bottom Bar -->
+    <div class="max-w-6xl mx-auto mt-12 md:mt-16 pt-6 md:pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-[10px] md:text-xs text-white/30 font-light">&copy; 2026 Olivia's Flowers. All rights reserved.</p>
+      <div class="flex items-center gap-4">
+        <a href="#" class="text-[10px] md:text-xs text-white/40 hover:text-sage transition-colors duration-300 uppercase tracking-widest">Instagram</a>
+        <a href="#" class="text-[10px] md:text-xs text-white/40 hover:text-sage transition-colors duration-300 uppercase tracking-widest">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glamour Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#F2ECE4',
+            charcoal: '#1C1C1C',
+            plum: '#6B2D3E',
+            'plum-dark': '#4A1F2B',
+            'warm-black': '#1A1815',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; background-color: #F2ECE4; color: #1C1C1C; }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .gallery-img { opacity: 0.6; transition: opacity 0.4s ease; }
+    .gallery-img:hover { opacity: 1; }
+    .service-card img { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .service-card:hover img { transform: scale(1.02); }
+    .nav-link { font-size: 0.75rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; transition: color 0.3s ease; }
+    .nav-link:hover { color: #6B2D3E; }
+    .section-label { font-size: 0.7rem; font-weight: 300; letter-spacing: 0.4em; text-transform: uppercase; color: rgba(28,28,28,0.5); }
+    .divider { width: 60px; height: 1px; background-color: rgba(28,28,28,0.15); margin: 0 auto; }
+  </style>
+</head>
+<body class="bg-cream text-charcoal antialiased leading-relaxed">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-cream/95 backdrop-blur-sm border-b border-charcoal/10">
+    <div class="max-w-7xl mx-auto px-8 py-3 flex items-center justify-between">
+      <!-- Left Nav -->
+      <nav class="flex-1">
+        <ul class="flex space-x-6">
+          <li><a href="#services" class="nav-link text-charcoal/70 hover:text-plum">Services</a></li>
+          <li><a href="#gallery" class="nav-link text-charcoal/70 hover:text-plum">Gallery</a></li>
+        </ul>
+      </nav>
+      <!-- Center Logo -->
+      <div class="flex-shrink-0 px-4">
+        <img src="logo.png" alt="Glamour Studio" class="h-20 w-auto object-contain">
+      </div>
+      <!-- Right Nav -->
+      <nav class="flex-1 text-right">
+        <ul class="flex justify-end space-x-6">
+          <li><a href="#about" class="nav-link text-charcoal/70 hover:text-plum">About</a></li>
+          <li><a href="#contact" class="nav-link text-charcoal/70 hover:text-plum">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="pt-32 pb-16 px-8 text-center">
+    <h1 class="font-serif text-5xl md:text-7xl font-light tracking-wide text-warm-black mb-4">Glamour Studio</h1>
+    <div class="divider mb-6"></div>
+    <p class="font-serif text-lg italic text-charcoal/60 max-w-2xl mx-auto">Where artistry meets care — timeless beauty for every occasion</p>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-12 px-8">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="section-label text-center mb-16">Services</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+
+        <div class="service-card group cursor-pointer">
+          <img src="womens-haircut.png" alt="Women's Haircut & Style" class="aspect-square object-cover w-full rounded-sm">
+          <p class="font-serif italic text-xs mt-2 text-center">Women's Haircut & Style</p>
+          <p class="text-[10px] tracking-wider text-charcoal/40 uppercase text-center">From $65</p>
+        </div>
+
+        <div class="service-card group cursor-pointer">
+          <img src="mens-haircut.png" alt="Men's Haircut" class="aspect-square object-cover w-full rounded-sm">
+          <p class="font-serif italic text-xs mt-2 text-center">Men's Haircut</p>
+          <p class="text-[10px] tracking-wider text-charcoal/40 uppercase text-center">From $35</p>
+        </div>
+
+        <div class="service-card group cursor-pointer">
+          <img src="full-color.png" alt="Full Color" class="aspect-square object-cover w-full rounded-sm">
+          <p class="font-serif italic text-xs mt-2 text-center">Full Color</p>
+          <p class="text-[10px] tracking-wider text-charcoal/40 uppercase text-center">From $95</p>
+        </div>
+
+        <div class="service-card group cursor-pointer">
+          <img src="balayage.png" alt="Balayage / Highlights" class="aspect-square object-cover w-full rounded-sm">
+          <p class="font-serif italic text-xs mt-2 text-center">Balayage</p>
+          <p class="text-[10px] tracking-wider text-charcoal/40 uppercase text-center">From $150</p>
+        </div>
+
+        <div class="service-card group cursor-pointer">
+          <img src="keratin.png" alt="Keratin Treatment" class="aspect-square object-cover w-full rounded-sm">
+          <p class="font-serif italic text-xs mt-2 text-center">Keratin Treatment</p>
+          <p class="text-[10px] tracking-wider text-charcoal/40 uppercase text-center">From $200</p>
+        </div>
+
+        <div class="service-card group cursor-pointer">
+          <img src="blowout.png" alt="Blowout & Styling" class="aspect-square object-cover w-full rounded-sm">
+          <p class="font-serif italic text-xs mt-2 text-center">Blowout & Styling</p>
+          <p class="text-[10px] tracking-wider text-charcoal/40 uppercase text-center">From $40</p>
+        </div>
+
+        <div class="service-card group cursor-pointer">
+          <img src="bridal.png" alt="Bridal & Special Events" class="aspect-square object-cover w-full rounded-sm">
+          <p class="font-serif italic text-xs mt-2 text-center">Bridal</p>
+          <p class="text-[10px] tracking-wider text-charcoal/40 uppercase text-center">From $180</p>
+        </div>
+
+        <div class="service-card group cursor-pointer">
+          <img src="extensions.png" alt="Extensions" class="aspect-square object-cover w-full rounded-sm">
+          <p class="font-serif italic text-xs mt-2 text-center">Extensions</p>
+          <p class="text-[10px] tracking-wider text-charcoal/40 uppercase text-center">From $300</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="py-16 px-8 bg-cream">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="section-label text-center mb-16">Portfolio</h2>
+      <div class="grid grid-cols-2 gap-4 max-w-3xl mx-auto mb-8">
+        <img src="photo_1.png" alt="Hair style 1" class="aspect-square object-cover rounded-sm w-full gallery-img">
+        <img src="photo_2.png" alt="Hair style 2" class="aspect-square object-cover rounded-sm w-full gallery-img">
+        <img src="photo_4.png" alt="Hair style 3" class="aspect-square object-cover rounded-sm w-full gallery-img">
+        <img src="photo_5.png" alt="Hair style 4" class="aspect-square object-cover rounded-sm w-full gallery-img">
+      </div>
+      <div class="grid grid-cols-2 gap-4 max-w-3xl mx-auto">
+        <img src="photo_6.png" alt="Hair style 5" class="aspect-square object-cover rounded-sm w-full gallery-img">
+        <img src="photo_7.png" alt="Hair style 6" class="aspect-square object-cover rounded-sm w-full gallery-img">
+        <img src="photo_9.png" alt="Hair style 7" class="aspect-square object-cover rounded-sm w-full gallery-img">
+        <img src="photo_10.png" alt="Hair style 8" class="aspect-square object-cover rounded-sm w-full gallery-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 px-8 bg-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="section-label mb-12">Visit Us</h2>
+      <div class="grid md:grid-cols-2 gap-12 text-center">
+        <div>
+          <p class="text-[10px] tracking-wider uppercase text-charcoal/60 mb-2">Address</p>
+          <p class="font-serif text-sm italic text-charcoal/70">123 Main Street, Suite 4<br>Stockholm, SE 10123</p>
+        </div>
+        <div>
+          <p class="text-[10px] tracking-wider uppercase text-charcoal/60 mb-2">Hours</p>
+          <p class="font-serif text-sm italic text-charcoal/70">Mon-Fri: 9am - 7pm<br>Saturday: 9am - 5pm</p>
+        </div>
+      </div>
+      <div class="mt-10">
+        <p class="text-[10px] tracking-wider uppercase text-charcoal/60 mb-2">Bookings</p>
+       <a href="tel:+5551234567" class="font-serif text-sm italic text-plum hover:text-plum-dark transition-colors">(555) 123-4567</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 px-8 bg-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="section-label mb-8">About Glamour Studio</h2>
+      <div class="divider mb-8"></div>
+      <p class="font-serif text-lg italic leading-relaxed text-charcoal/70 mb-8">Where style meets expertise. Over 15 years of excellence, five thousand clients transformed. We believe everyone deserves to feel beautiful.</p>
+      <div class="flex justify-center gap-12">
+        <div>
+          <p class="font-serif text-3xl text-charcoal">15+</p>
+          <p class="text-[10px] tracking-wider uppercase text-charcoal/40">Years</p>
+        </div>
+        <div>
+          <p class="font-serif text-3xl text-charcoal">5K+</p>
+          <p class="text-[10px] tracking-wider uppercase text-charcoal/40">Clients</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-charcoal text-cream/50 py-8 px-8">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-[10px] tracking-[0.2em] uppercase font-light">© 2026 Glamour Studio. All rights reserved.</p>
+      <div class="flex space-x-8 text-[10px] tracking-[0.2em] uppercase font-light">
+        <a href="#" class="hover:text-cream transition-colors">Instagram</a>
+        <a href="#" class="hover:text-cream transition-colors">Facebook</a>
+        <a href="#" class="hover:text-cream transition-colors">Pinterest</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
